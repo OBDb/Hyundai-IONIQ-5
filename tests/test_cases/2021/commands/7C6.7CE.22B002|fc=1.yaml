@@ -1,6 +1,13 @@
 command_id: 7C6.7CE.22B002|fc=1
 test_cases:
 - expected_values:
+    IONIQ5_ODO_KM: 120361
+    IONIQ5_ODO_MI: 0
+  response: |-
+    7CE100F62B002E00000
+    7CE2100FFB301D62900
+    7CE220000AAAAAAAAAA
+- expected_values:
     IONIQ5_ODO_KM: 120296
     IONIQ5_ODO_MI: 0
   response: |-
