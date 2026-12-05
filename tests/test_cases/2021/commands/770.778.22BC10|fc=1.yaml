@@ -5,3 +5,13 @@ test_cases:
   response: |-
     778100B62BC10CF2C0C
     778211000200000AAAA
+- expected_values:
+    IONIQ5_LIGHTS_CODE: 15
+  response: |-
+    778100B62BC10CF2C0C
+    7782110F0000000AAAA
+- expected_values:
+    IONIQ5_LIGHTS_CODE: 15
+  response: |-
+    778100B62BC10CF2C0C
+    7782110F0300000AAAA
