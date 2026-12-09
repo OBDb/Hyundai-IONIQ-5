@@ -1,4 +1,4 @@
-command_id: 7A0.7A8.22B00C|fc=1
+command_id: 7A0.7A8.22B00C|fc=1,f=2028-;-2024
 test_cases:
 - expected_values:
     IONIQ5_HEATED_WHEEL: 0
