@@ -257,7 +257,7 @@
     {"id": "IONIQ5_INVERTER_T",              "path": "Engine", "fmt": {"bix": 216, "len": 16, "blsb": true, "max": 327.67, "min": -327.68,            "div": 100,   "sign": true, "unit": "celsius"      }, "name": "Inverter temperature"},
     {"id": "IONIQ5_HEAT_SINK_T",             "path": "Engine", "fmt": {"bix": 448, "len": 16, "blsb": true, "max": 327.67, "min": -327.68,            "div": 100,   "sign": true, "unit": "celsius"      }, "name": "Heat sink temperature"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "E002"}, "freq": 5,
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "E002"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "IONIQ5_ACT_DRIVE_MOTOR_SPD", "path": "Movement", "fmt": {"bix": 32,  "len": 16, "blsb": true, "max": 32767, "min": -32768,             "sign": true, "unit": "rpm"          }, "name": "Actual drive motor speed"},
     {"id": "IONIQ5_DRIVE_MOTOR_TQ",      "path": "Engine",   "fmt": {"bix": 48,  "len": 16, "blsb": true, "max": 3276,  "min": -3276,  "div": 10,  "sign": true, "unit": "newtonMeters" }, "name": "Drive motor torque reference"},
