@@ -194,7 +194,7 @@ test_cases:
 - expected_values:
     IONIQ5_ODO_KM: 0
     IONIQ5_ODO_MI: 0
-  response: "7CE 10 14 62 B0 02 40 00 00 \n7CE 21 00 00 B3 00 00 00 00 \n7CE 22 00
+  response: "7CE 10 14 62 B0 02 40 00 00 \n7CE 21 00 00 B7 00 00 00 00 \n7CE 22 00
     00 00 00 00 00 00 "
 - expected_values:
     IONIQ5_ODO_KM: 0
