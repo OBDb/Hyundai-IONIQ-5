@@ -12,6 +12,11 @@ test_cases:
     22 3C 59 00 00 97 00 00 \n7CE 23 00 00 00 00 AA AA AA "
 - expected_values:
     IONIQ5_ODO_KM: 0
+    IONIQ5_ODO_MI: 8957
+  response: "22B002\n7CE 10 18 62 B0 02 D6 00 00 \n7CE 21 00 FF 94 00 00 00 00 \n7CE
+    22 22 FD 00 00 97 00 00 \n7CE 23 00 00 00 00 AA AA AA "
+- expected_values:
+    IONIQ5_ODO_KM: 0
     IONIQ5_ODO_MI: 5081
   response: "22B002\n7CE 10 18 62 B0 02 D6 00 00 \n7CE 21 00 FF 97 00 00 00 00 \n7CE
     22 13 D9 00 00 99 00 04 \n7CE 23 00 00 00 00 AA AA AA "
@@ -20,11 +25,6 @@ test_cases:
     IONIQ5_ODO_MI: 5839
   response: "22B002\n7CE 10 18 62 B0 02 D6 00 00 \n7CE 21 00 FF A0 00 00 00 00 \n7CE
     22 16 CF 00 00 A0 02 60 \n7CE 23 00 00 00 00 AA AA AA "
-- expected_values:
-    IONIQ5_ODO_KM: 0
-    IONIQ5_ODO_MI: 14585
-  response: "22B002\n7CE 10 18 62 B0 02 D6 00 00 \n7CE 21 00 FF A3 00 00 00 00 \n7CE
-    22 38 F9 00 00 A5 02 40 \n7CE 23 00 00 00 00 AA AA AA "
 - expected_values:
     IONIQ5_ODO_KM: 0
     IONIQ5_ODO_MI: 5797
