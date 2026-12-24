@@ -179,6 +179,15 @@ test_cases:
     7CE2300000000AAAAAA
 - expected_values:
     IONIQ5_ODO_KM: 0
+    IONIQ5_ODO_MI: 8960
+  response: |-
+    22B0025
+    7CE101862B002D60000
+    7CE2100FFB500000000
+    7CE2223000000B60000
+    7CE2300000000AAAAAA
+- expected_values:
+    IONIQ5_ODO_KM: 0
     IONIQ5_ODO_MI: 16250
   response: |-
     22B0025
