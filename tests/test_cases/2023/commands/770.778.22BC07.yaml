@@ -1,0 +1,27 @@
+# Synthetic ISO-TP examples for decoder testing only.
+command_id: 770.778.22BC07
+test_cases:
+- expected_values:
+    IONIQ5_REAR_DEFOGGER: 0
+    IONIQ5_INDICATOR_CODE: 0
+  response: |-
+    778100B62BC07FFFFFF
+    77821F000000000AAAA
+- expected_values:
+    IONIQ5_REAR_DEFOGGER: 1
+    IONIQ5_INDICATOR_CODE: 1
+  response: |-
+    778100B62BC07FFFFFF
+    77821F000020004AAAA
+- expected_values:
+    IONIQ5_REAR_DEFOGGER: 0
+    IONIQ5_INDICATOR_CODE: 2
+  response: |-
+    778100B62BC07FFFFFF
+    77821F000000008AAAA
+- expected_values:
+    IONIQ5_REAR_DEFOGGER: 1
+    IONIQ5_INDICATOR_CODE: 3
+  response: |-
+    778100B62BC07FFFFFF
+    77821F00002000CAAAA

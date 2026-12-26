@@ -1,0 +1,31 @@
+# Synthetic ISO-TP examples for decoder testing only.
+command_id: 770.778.22BC09
+test_cases:
+- expected_values:
+    IONIQ5_LOW_BEAM_CODE: 0
+    IONIQ5_PARK_LAMP_CODE: 0
+    IONIQ5_HIGH_BEAM_CODE: 0
+  response: |-
+    778100B62BC09FFFFFF
+    77821F000000000AAAA
+- expected_values:
+    IONIQ5_LOW_BEAM_CODE: 1
+    IONIQ5_PARK_LAMP_CODE: 2
+    IONIQ5_HIGH_BEAM_CODE: 1
+  response: |-
+    778100B62BC09FFFFFF
+    77821F000004021AAAA
+- expected_values:
+    IONIQ5_LOW_BEAM_CODE: 2
+    IONIQ5_PARK_LAMP_CODE: 1
+    IONIQ5_HIGH_BEAM_CODE: 3
+  response: |-
+    778100B62BC09FFFFFF
+    77821F000008013AAAA
+- expected_values:
+    IONIQ5_LOW_BEAM_CODE: 3
+    IONIQ5_PARK_LAMP_CODE: 3
+    IONIQ5_HIGH_BEAM_CODE: 2
+  response: |-
+    778100B62BC09FFFFFF
+    77821F00000C032AAAA
