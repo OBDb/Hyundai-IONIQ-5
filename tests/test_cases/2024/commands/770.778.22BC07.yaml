@@ -1,0 +1,7 @@
+command_id: 770.778.22BC07
+test_cases:
+- expected_values:
+    IONIQ5_TURN: 0
+  response: |-
+    778100B62BC07380013
+    77821FE00000840AAAA
