@@ -1,0 +1,9 @@
+command_id: 770.778.22BC09
+test_cases:
+- expected_values:
+    IONIQ5_HIGH_BEAM_CODE: 0
+    IONIQ5_LOW_BEAM_CODE: 0
+    IONIQ5_PARK_LAMP_CODE: 3
+  response: |-
+    778100B62BC09301003
+    77821CC00080030AAAA

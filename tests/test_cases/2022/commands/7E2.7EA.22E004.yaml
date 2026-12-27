@@ -3,6 +3,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 14.70174
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 0
+    IONIQ5_GEAR: PARK
     IONIQ5_VSS_HD: 0
   response: |-
     000
@@ -17,6 +18,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 14.6617
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 0
+    IONIQ5_GEAR: PARK
     IONIQ5_VSS_HD: 0
   response: |-
     74C2900AAAAAAAAAAAA
@@ -28,6 +30,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 12.50048
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 0
+    IONIQ5_GEAR: PARK
     IONIQ5_VSS_HD: 0
   response: |-
     7EA102262E004FC0000
@@ -38,6 +41,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 12.75049
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 0
+    IONIQ5_GEAR: PARK
     IONIQ5_VSS_HD: 0
   response: |-
     7EA102262E004FC0000
@@ -48,6 +52,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 14.01958
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 0
+    IONIQ5_GEAR: REVERSE
     IONIQ5_VSS_HD: 0
   response: |-
     7EA102262E004FC0000
@@ -58,6 +63,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 14.91073
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 0
+    IONIQ5_GEAR: PARK
     IONIQ5_VSS_HD: 0
   response: |-
     7EA102262E004FC0000
@@ -68,6 +74,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 14.72176
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 0
+    IONIQ5_GEAR: PARK
     IONIQ5_VSS_HD: 0
   response: |-
     7EA102262E004FC0000
@@ -83,6 +90,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 14.97177
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 0
+    IONIQ5_GEAR: PARK
     IONIQ5_VSS_HD: 0
   response: |-
     7EA102262E004FC0000
@@ -98,6 +106,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 14.70174
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 0
+    IONIQ5_GEAR: REVERSE
     IONIQ5_VSS_HD: -2.92188
   response: |-
     7EA102262E004FC0000
@@ -108,6 +117,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 13.80961
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 0
+    IONIQ5_GEAR: DRIVE
     IONIQ5_VSS_HD: 83.98438
   response: |-
     7EA102262E004FC0000
@@ -118,6 +128,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 11.52046
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 0
+    IONIQ5_GEAR: PARK
     IONIQ5_VSS_HD: 0
   response: |-
     7EA102262E004FC0000
@@ -128,6 +139,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 14.70222
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 4.44336
+    IONIQ5_GEAR: DRIVE
     IONIQ5_VSS_HD: 13.60938
   response: |-
     7EA102262E004FC0000
@@ -138,6 +150,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 13.27053
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 38.18359
+    IONIQ5_GEAR: DRIVE
     IONIQ5_VSS_HD: 88.09375
   response: |-
     7EA102262E004FC0000
@@ -148,6 +161,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 13.75004
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 46.82617
+    IONIQ5_GEAR: DRIVE
     IONIQ5_VSS_HD: 67.5625
   response: |-
     7EA102262E004FC0000
@@ -158,6 +172,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 12.71973
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 42.82227
+    IONIQ5_GEAR: DRIVE
     IONIQ5_VSS_HD: 73.0625
   response: |-
     7EA102262E004FC0000
@@ -168,6 +183,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 13.76127
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 63.57422
+    IONIQ5_GEAR: DRIVE
     IONIQ5_VSS_HD: 81.5625
   response: |-
     7EA102262E004FC0000
@@ -178,6 +194,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 13.86137
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 100
+    IONIQ5_GEAR: DRIVE
     IONIQ5_VSS_HD: 0.45312
   response: |-
     7EA102262E004FC0000
@@ -188,6 +205,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 14.78035
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 100
+    IONIQ5_GEAR: DRIVE
     IONIQ5_VSS_HD: 14.45312
   response: |-
     7EA102262E004FC0000
@@ -198,6 +216,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 13.90141
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 36.52344
+    IONIQ5_GEAR: DRIVE
     IONIQ5_VSS_HD: 30.875
   response: |-
     7EA102262E004FC0000
@@ -208,6 +227,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 12.71045
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 90.18555
+    IONIQ5_GEAR: DRIVE
     IONIQ5_VSS_HD: 96.75
   response: |-
     7EA102262E004FC0000
@@ -218,6 +238,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 12.83057
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 99.16992
+    IONIQ5_GEAR: DRIVE
     IONIQ5_VSS_HD: 73.6875
   response: |-
     7EA102262E004FC0000
@@ -228,6 +249,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 12.71045
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 0.63477
+    IONIQ5_GEAR: DRIVE
     IONIQ5_VSS_HD: 25.98438
   response: |-
     7EA102262E004FC0000
@@ -238,6 +260,7 @@ test_cases:
 - expected_values:
     IONIQ5_12V_V: 12.61865
     IONIQ5_ACCELERATOR_PEDAL_POSITION: 0
+    IONIQ5_GEAR: PARK
     IONIQ5_VSS_HD: 0
   response: |-
     7EC26001E1D1E1EAAAA

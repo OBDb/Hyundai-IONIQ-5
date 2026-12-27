@@ -95,13 +95,38 @@
     {"id": "IONIQ5_DC_INLET_T_2",              "path": "Battery.Charging", "fmt": {"bix": 72, "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "DC inlet temperature 2"},
     {"id": "IONIQ5_AC_INLET_T_1",              "path": "Battery.Charging", "fmt": {"bix": 80, "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "AC inlet temperature 1"}
   ]},
-{ "hdr": "770", "rax": "778", "cmd": {"22": "BC03"}, "freq": 1, "dbgfilter": { "from": 2026 },
+{ "hdr": "770", "rax": "778", "cmd": {"22": "BC03"}, "freq": 1, "filter": { "to": 2024 },
   "signals": [
-    {"id": "IONIQ5_LOW_BEAMS", "path": "Lights", "fmt": {"bix": 48, "len": 8, "max": 255, "unit": "scalar" }, "name": "Low beams"}
+    {"id": "IONIQ5_DOOR_FL",   "path": "Doors",   "fmt": {"bix": 34, "len": 1, "max": 1,   "unit": "noyes"  }, "name": "Front left door open?"},
+    {"id": "IONIQ5_DOOR_RR",   "path": "Doors",   "fmt": {"bix": 37, "len": 1, "max": 1,   "unit": "noyes"  }, "name": "Rear right door open?"},
+    {"id": "IONIQ5_IGN",       "path": "Control", "fmt": {"bix": 41, "len": 2, "max": 3,   "unit": "scalar" }, "name": "Ignition state"},
+    {"id": "IONIQ5_LOW_BEAMS", "path": "Lights",  "fmt": {"bix": 48, "len": 8, "max": 255, "unit": "scalar" }, "name": "Low beams"}
+  ]},
+{ "hdr": "770", "rax": "778", "cmd": {"22": "BC03"}, "freq": 1, "filter": { "from": 2025 }, "dbgfilter": { "from": 2028 },
+  "signals": [
+    {"id": "IONIQ5_BODY_RAW_2025", "path": "Doors", "fmt": {"bix": 32, "len": 8, "max": 255, "unit": "scalar" }, "name": "Body status, raw"}
+  ]},
+{ "hdr": "770", "rax": "778", "cmd": {"22": "BC04"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2024 },
+  "signals": [
+    {"id": "IONIQ5_LOCK_FL", "path": "Doors",     "fmt": {"bix": 36, "len": 1, "max": 1, "unit": "scalar" }, "name": "Front left door locked?"},
+    {"id": "IONIQ5_LOCK_FR", "path": "Doors",     "fmt": {"bix": 37, "len": 1, "max": 1, "unit": "scalar" }, "name": "Front right door locked?"},
+    {"id": "IONIQ5_BELT_RM", "path": "Seatbelts", "fmt": {"bix": 52, "len": 1, "max": 1, "unit": "noyes"  }, "name": "Rear middle seatbelt latched?"},
+    {"id": "IONIQ5_BELT_RL", "path": "Seatbelts", "fmt": {"bix": 53, "len": 1, "max": 1, "unit": "noyes"  }, "name": "Rear left seatbelt latched?"},
+    {"id": "IONIQ5_BELT_RR", "path": "Seatbelts", "fmt": {"bix": 54, "len": 1, "max": 1, "unit": "noyes"  }, "name": "Rear right seatbelt latched?"}
   ]},
 { "hdr": "770", "rax": "778", "cmd": {"22": "BC06"}, "freq": 1, "dbgfilter": { "from": 2028 },
   "signals": [
     {"id": "IONIQ5_BRAKE_LIGHT", "path": "Lights", "fmt": {"bix": 32, "len": 8, "max": 255, "unit": "scalar" }, "name": "Brake light"}
+  ]},
+{ "hdr": "770", "rax": "778", "cmd": {"22": "BC07"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2024 },
+  "signals": [
+    {"id": "IONIQ5_TURN", "path": "Lights", "fmt": {"bix": 60, "len": 2, "max": 3, "unit": "scalar" }, "name": "Turn signal state"}
+  ]},
+{ "hdr": "770", "rax": "778", "cmd": {"22": "BC09"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2024 },
+  "signals": [
+    {"id": "IONIQ5_LOW_BEAM_CODE",  "path": "Lights", "fmt": {"bix": 48, "len": 2, "max": 3, "unit": "scalar" }, "name": "Low beam state"},
+    {"id": "IONIQ5_PARK_LAMP_CODE", "path": "Lights", "fmt": {"bix": 58, "len": 2, "max": 3, "unit": "scalar" }, "name": "Parking light state"},
+    {"id": "IONIQ5_HIGH_BEAM_CODE", "path": "Lights", "fmt": {"bix": 62, "len": 2, "max": 3, "unit": "scalar" }, "name": "High beam state"}
   ]},
 { "hdr": "770", "rax": "778", "fcm1": true, "cmd": {"22": "BC10"}, "freq": 5, "dbgfilter": { "from": 2028 },
   "signals": [
@@ -234,7 +259,14 @@
   "signals": [
     {"id": "IONIQ5_ACCELERATOR_PEDAL_POSITION", "path": "Control",  "fmt": {"bix": 64, "len": 16, "blsb": true, "max": 100,                             "div": 512,                               "unit": "percent"           }, "name": "Accelerator pedal position"},
     {"id": "IONIQ5_VSS_HD",                     "path": "Movement", "fmt": {"bix": 80, "len": 16, "blsb": true, "max": 511, "min": -512, "mul": 156.25, "div": 10000, "sign": true,               "unit": "kilometersPerHour" }, "name": "Vehicle speed, high resolution", "suggestedMetric": "speed"},
-    {"id": "IONIQ5_12V_V",                      "path": "Battery",  "fmt": {"bix": 96, "len": 16, "blsb": true, "max": 32,               "mul": 4.883,  "div": 10000,               "nullmin": 0, "unit": "volts"             }, "name": "Auxiliary battery voltage",      "suggestedMetric": "starterBatteryVoltage"}
+    {"id": "IONIQ5_12V_V",                      "path": "Battery",  "fmt": {"bix": 96, "len": 16, "blsb": true, "max": 32,               "mul": 4.883,  "div": 10000,               "nullmin": 0, "unit": "volts"             }, "name": "Auxiliary battery voltage",      "suggestedMetric": "starterBatteryVoltage"},
+    {"id": "IONIQ5_GEAR", "path": "Transmission", "name": "Gear selector", "suggestedMetric": "gearSelector", "fmt": {"bix": 116, "len": 4, "map": {
+          "0": { "description": "Park",    "value": "PARK" },
+          "5": { "description": "Drive",   "value": "DRIVE" },
+          "6": { "description": "Neutral", "value": "NEUTRAL" },
+          "7": { "description": "Reverse", "value": "REVERSE" }
+        }}
+    }
   ]},
 { "hdr": "7E2", "rax": "7EA", "cmd": {"22": "E005"}, "freq": 1, "dbgfilter": { "from": 2028 },
   "signals": [
@@ -432,20 +464,21 @@
   ]},
 { "hdr": "7E4", "rax": "7EC", "fcm1": true, "cmd": {"22": "0105"}, "freq": 1, "dbgfilter": { "from": 2028 },
   "signals": [
-    {"id": "IONIQ5_BATTERY_PACK_B06", "path": "Battery", "fmt": {"bix": 72,  "len": 8,  "max": 80,     "min": -40,                        "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B06"},
-    {"id": "IONIQ5_BATTERY_PACK_B07", "path": "Battery", "fmt": {"bix": 80,  "len": 8,  "max": 80,     "min": -40,                        "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B07"},
-    {"id": "IONIQ5_BATTERY_PACK_B08", "path": "Battery", "fmt": {"bix": 88,  "len": 8,  "max": 80,     "min": -40,                        "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B08"},
-    {"id": "IONIQ5_BATTERY_PACK_B09", "path": "Battery", "fmt": {"bix": 96,  "len": 8,  "max": 80,     "min": -40,                        "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B09"},
-    {"id": "IONIQ5_BATTERY_PACK_B10", "path": "Battery", "fmt": {"bix": 104, "len": 8,  "max": 80,     "min": -40,                        "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B10"},
-    {"id": "IONIQ5_BATTERY_PACK_B11", "path": "Battery", "fmt": {"bix": 112, "len": 8,  "max": 80,     "min": -40,                        "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B11"},
-    {"id": "IONIQ5_BATTERY_PACK_B12", "path": "Battery", "fmt": {"bix": 120, "len": 8,  "max": 80,     "min": -40,                        "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B12"},
-    {"id": "IONIQ5_HVBAT_SOH",        "path": "Battery", "fmt": {"bix": 200, "len": 16, "max": 100,                          "div": 10,                 "nullmin": 0,                    "unit": "percent"       }, "name": "HV battery state of health",  "suggestedMetric": "stateOfHealth"},
-    {"id": "IONIQ5_HVBAT_WH",         "path": "Battery", "fmt": {"bix": 224, "len": 16, "max": 131.07,             "mul": 2, "div": 1000,                             "nullmax": 131.07, "unit": "kilowattHours" }, "name": "HV battery remaining energy"},
-    {"id": "IONIQ5_HVBAT_SOC_DISP",   "path": "Battery", "fmt": {"bix": 248, "len": 8,  "max": 100,                          "div": 2,                                                   "unit": "percent"       }, "name": "HV battery charge",           "suggestedMetric": "stateOfCharge"},
-    {"id": "IONIQ5_BATTERY_PACK_B13", "path": "Battery", "fmt": {"bix": 312, "len": 8,  "max": 80,     "min": -40,                        "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B13"},
-    {"id": "IONIQ5_BATTERY_PACK_B14", "path": "Battery", "fmt": {"bix": 320, "len": 8,  "max": 80,     "min": -40,                        "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B14"},
-    {"id": "IONIQ5_BATTERY_PACK_B15", "path": "Battery", "fmt": {"bix": 328, "len": 8,  "max": 80,     "min": -40,                        "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B15"},
-    {"id": "IONIQ5_BATTERY_PACK_B16", "path": "Battery", "fmt": {"bix": 336, "len": 8,  "max": 80,     "min": -40,                        "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B16"}
+    {"id": "IONIQ5_BATTERY_PACK_B06", "path": "Battery", "fmt": {"bix": 72,  "len": 8,  "max": 80,     "min": -40,                         "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B06"},
+    {"id": "IONIQ5_BATTERY_PACK_B07", "path": "Battery", "fmt": {"bix": 80,  "len": 8,  "max": 80,     "min": -40,                         "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B07"},
+    {"id": "IONIQ5_BATTERY_PACK_B08", "path": "Battery", "fmt": {"bix": 88,  "len": 8,  "max": 80,     "min": -40,                         "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B08"},
+    {"id": "IONIQ5_BATTERY_PACK_B09", "path": "Battery", "fmt": {"bix": 96,  "len": 8,  "max": 80,     "min": -40,                         "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B09"},
+    {"id": "IONIQ5_BATTERY_PACK_B10", "path": "Battery", "fmt": {"bix": 104, "len": 8,  "max": 80,     "min": -40,                         "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B10"},
+    {"id": "IONIQ5_BATTERY_PACK_B11", "path": "Battery", "fmt": {"bix": 112, "len": 8,  "max": 80,     "min": -40,                         "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B11"},
+    {"id": "IONIQ5_BATTERY_PACK_B12", "path": "Battery", "fmt": {"bix": 120, "len": 8,  "max": 80,     "min": -40,                         "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B12"},
+    {"id": "IONIQ5_HVBAT_HTR1_T",     "path": "Battery", "fmt": {"bix": 184, "len": 8,  "max": 127,    "min": -128,                        "sign": true,                                  "unit": "celsius"       }, "name": "HV battery heater 1 temperature"},
+    {"id": "IONIQ5_HVBAT_SOH",        "path": "Battery", "fmt": {"bix": 200, "len": 16, "max": 100,                           "div": 10,                 "nullmin": 0,                    "unit": "percent"       }, "name": "HV battery state of health",      "suggestedMetric": "stateOfHealth"},
+    {"id": "IONIQ5_HVBAT_WH",         "path": "Battery", "fmt": {"bix": 224, "len": 16, "max": 131.07,              "mul": 2, "div": 1000,                             "nullmax": 131.07, "unit": "kilowattHours" }, "name": "HV battery remaining energy"},
+    {"id": "IONIQ5_HVBAT_SOC_DISP",   "path": "Battery", "fmt": {"bix": 248, "len": 8,  "max": 100,                           "div": 2,                                                   "unit": "percent"       }, "name": "HV battery charge",               "suggestedMetric": "stateOfCharge"},
+    {"id": "IONIQ5_BATTERY_PACK_B13", "path": "Battery", "fmt": {"bix": 312, "len": 8,  "max": 80,     "min": -40,                         "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B13"},
+    {"id": "IONIQ5_BATTERY_PACK_B14", "path": "Battery", "fmt": {"bix": 320, "len": 8,  "max": 80,     "min": -40,                         "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B14"},
+    {"id": "IONIQ5_BATTERY_PACK_B15", "path": "Battery", "fmt": {"bix": 328, "len": 8,  "max": 80,     "min": -40,                         "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B15"},
+    {"id": "IONIQ5_BATTERY_PACK_B16", "path": "Battery", "fmt": {"bix": 336, "len": 8,  "max": 80,     "min": -40,                         "sign": true,                                  "unit": "celsius"       }, "name": "Battery pack B16"}
   ]},
 { "hdr": "7E4", "rax": "7EC", "fcm1": true, "cmd": {"22": "0106"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2028 },
   "signals": [

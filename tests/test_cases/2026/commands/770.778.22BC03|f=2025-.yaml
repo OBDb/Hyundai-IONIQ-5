@@ -1,0 +1,37 @@
+command_id: 770.778.22BC03|f=2025-
+test_cases:
+- expected_values:
+    IONIQ5_BODY_RAW_2025: 7
+  response: |-
+    22BC03
+    778100862BC03F00000
+    778210007AAAAAAAAAA
+- expected_values:
+    IONIQ5_BODY_RAW_2025: 15
+  response: |-
+    22BC03
+    778100862BC03F00000
+    77821000FAAAAAAAAAA
+- expected_values:
+    IONIQ5_BODY_RAW_2025: 7
+  response: "778 10 08 62 BC 03 F0 00 00 \n778 21 00 07 AA AA AA AA AA "
+- expected_values:
+    IONIQ5_BODY_RAW_2025: 0
+  response: |-
+    778100862BC03F00000
+    778210000AAAAAAAAAA
+- expected_values:
+    IONIQ5_BODY_RAW_2025: 4
+  response: |-
+    778100862BC03F00000
+    778210004AAAAAAAAAA
+- expected_values:
+    IONIQ5_BODY_RAW_2025: 7
+  response: |-
+    778100862BC03F00000
+    778210007AAAAAAAAAA
+- expected_values:
+    IONIQ5_BODY_RAW_2025: 15
+  response: |-
+    778100862BC03F00000
+    77821000FAAAAAAAAAA
