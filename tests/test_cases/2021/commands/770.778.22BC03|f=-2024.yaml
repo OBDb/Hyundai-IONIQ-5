@@ -1,16 +1,25 @@
-command_id: 770.778.22BC03
+command_id: 770.778.22BC03|f=-2024
 test_cases:
 - expected_values:
+    IONIQ5_DOOR_FL: 0
+    IONIQ5_DOOR_RR: 0
+    IONIQ5_IGN: 3
     IONIQ5_LOW_BEAMS: 0
   response: |-
     778100B62BC03FDEE20
     778216300620000AAAA
 - expected_values:
+    IONIQ5_DOOR_FL: 0
+    IONIQ5_DOOR_RR: 0
+    IONIQ5_IGN: 3
     IONIQ5_LOW_BEAMS: 4
   response: |-
     778100B62BC03FDEE20
     77821630A640400AAAA
 - expected_values:
+    IONIQ5_DOOR_FL: 0
+    IONIQ5_DOOR_RR: 0
+    IONIQ5_IGN: 3
     IONIQ5_LOW_BEAMS: 4
   response: |-
     778100B62BC03FDEE20
