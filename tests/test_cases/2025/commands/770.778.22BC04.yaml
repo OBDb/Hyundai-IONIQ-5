@@ -1,0 +1,11 @@
+command_id: 770.778.22BC04
+test_cases:
+- expected_values:
+    IONIQ5_BELT_RL: 0
+    IONIQ5_BELT_RM: 0
+    IONIQ5_BELT_RR: 1
+    IONIQ5_LOCK_FL: 0
+    IONIQ5_LOCK_FR: 0
+  response: |-
+    778100B62BC04BFFEBF
+    7782178000E0200AAAA
