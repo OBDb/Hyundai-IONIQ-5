@@ -106,7 +106,7 @@
   "signals": [
     {"id": "IONIQ5_BODY_RAW_2025", "path": "Doors", "fmt": {"bix": 32, "len": 8, "max": 255, "unit": "scalar" }, "name": "Body status, raw"}
   ]},
-{ "hdr": "770", "rax": "778", "cmd": {"22": "BC04"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2027 },
+{ "hdr": "770", "rax": "778", "cmd": {"22": "BC04"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2028 },
   "signals": [
     {"id": "IONIQ5_LOCK_FL", "path": "Doors",     "fmt": {"bix": 36, "len": 1, "max": 1, "unit": "scalar" }, "name": "Front left door locked?"},
     {"id": "IONIQ5_LOCK_FR", "path": "Doors",     "fmt": {"bix": 37, "len": 1, "max": 1, "unit": "scalar" }, "name": "Front right door locked?"},
@@ -122,7 +122,7 @@
   "signals": [
     {"id": "IONIQ5_TURN", "path": "Lights", "fmt": {"bix": 60, "len": 2, "max": 3, "unit": "scalar" }, "name": "Turn signal state"}
   ]},
-{ "hdr": "770", "rax": "778", "cmd": {"22": "BC09"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2027 },
+{ "hdr": "770", "rax": "778", "cmd": {"22": "BC09"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2028 },
   "signals": [
     {"id": "IONIQ5_LOW_BEAM_CODE",  "path": "Lights", "fmt": {"bix": 48, "len": 2, "max": 3, "unit": "scalar" }, "name": "Low beam state"},
     {"id": "IONIQ5_PARK_LAMP_CODE", "path": "Lights", "fmt": {"bix": 58, "len": 2, "max": 3, "unit": "scalar" }, "name": "Parking light state"},
